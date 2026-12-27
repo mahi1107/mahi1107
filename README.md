@@ -7,7 +7,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=480&height=40&lines=Building+beautiful%2C+functional+things.;One+algorithm+at+a+time.)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahi-singh-b772382b4)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LunaLogic)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mahi1107)
 [![Email](https://img.shields.io/badge/Email-mahimanoj1107%40gmail.com-A78BFA?style=flat-square&logo=gmail&logoColor=white)](mailto:mahimanoj1107@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=LunaLogic&style=flat-square&color=A78BFA)](https://github.com/LunaLogic)
 
